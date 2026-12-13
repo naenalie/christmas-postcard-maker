@@ -6,6 +6,8 @@ Built as a client project in December 2026. No backend, no build step, no sign-u
 
 **Live demo:** https://naenalie.github.io/christmas-postcard-maker/
 
+![Kartu Pos Natal: card preview on the left, controls on the right](docs/screenshot.jpg)
+
 > Antarmuka situs memakai Bahasa Indonesia. / The site's interface is in Indonesian.
 
 ## Features
@@ -60,5 +62,6 @@ It's a static site. This repo is published with GitHub Pages from the `main` bra
 
 ## Credits
 
+- Cross-stitch sticker elements by @olga-cherniak, as credited in the site's footer.
 - Interface writing and design process adapted from [unslop](https://github.com/heydamir) by Damir Sokolovsky (@heydamir), CC BY 4.0.
 - [mp4-muxer](https://github.com/Vanilagy/mp4-muxer) by Vanilagy, MIT License.
